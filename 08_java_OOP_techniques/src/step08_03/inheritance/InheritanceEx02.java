@@ -1,0 +1,78 @@
+package step08_03.inheritance;
+
+/*
+
+	# 메서드 오버라이딩 ( Method Overriding )
+	
+	- 부모클래스로부터 상속 받은 메서드를 재정의(overriding)하여 사용한다.
+	
+	- 부모클래스의 메서드와 이름이 같고 구현되는 기능이 다르다.
+	
+	- 객체지향 기법의 다형성(polymorphism)을 구현하는 핵심기능이다.
+	
+	- 메서드 오버로딩과 혼용되기 쉽다.
+	     메서드 오버라이딩 : 부모클래스와 자녀클래스 사이의 메서드이름이 같음(재 정의)
+	     메서드 오버로딩 : 같은 클래스 안에서 메서드이름이 같음(중복 정의)
+
+*/
+
+class Wizard2 extends Beginner {
+	
+	// 메서드 재정의 ( 메서드 오버라이딩 )
+	// 부모클래스의 메서드와 이름은 같지만 구현되는 기능이 다르다.
+	void levelUp() {
+		this.level++;
+		this.power += 5;
+		this.dex   += 100;
+		this.life  += 100;
+		this.mana  += 3000;
+	}
+	
+	void fireBall() { // Wizard2 클래스만의 메서드(기능) 추가
+		System.out.println("\n wizard2 fireBall! \n");
+	}
+	
+}
+
+class Warrior2 extends Beginner {
+	
+	// 메서드 재정의 ( 메서드 오버라이딩 )
+	// 부모클래스의 메서드와 이름은 같지만 구현되는 기능이 다르다.
+	void levelUp() {
+		this.level++;
+		this.power += 1000;
+		this.dex   += 100;
+		this.life  += 1000;
+		this.mana  += 5;
+	}
+	
+	void dash() { // Warrior2 클래스만의 메서드(기능) 추가
+		System.out.println("\n warrior2 dash! \n");
+	}
+	
+}
+
+
+public class InheritanceEx02 {
+
+	public static void main(String[] args) {
+		
+		Wizard2 wizard2 = new Wizard2();
+		wizard2.showStatus();
+		wizard2.levelUp();
+		wizard2.levelUp();
+		wizard2.levelUp();
+		wizard2.showStatus();
+		
+		System.out.println("\n===========\n");
+		
+		Warrior2 warrior2 = new Warrior2();
+		warrior2.showStatus();
+		warrior2.levelUp();
+		warrior2.levelUp();
+		warrior2.levelUp();
+		warrior2.showStatus();
+		
+	}
+
+}

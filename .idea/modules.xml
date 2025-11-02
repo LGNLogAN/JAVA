@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/01_java_basic/01_java_basic.iml" filepath="$PROJECT_DIR$/01_java_basic/01_java_basic.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02_java_array_basic/02_java_array_basic.iml" filepath="$PROJECT_DIR$/02_java_array_basic/02_java_array_basic.iml" />
+      <module fileurl="file://$PROJECT_DIR$/03_java_array_arrayAdvanced/03_java_array_arrayAdvanced.iml" filepath="$PROJECT_DIR$/03_java_array_arrayAdvanced/03_java_array_arrayAdvanced.iml" />
+      <module fileurl="file://$PROJECT_DIR$/04_java_string/04_java_string.iml" filepath="$PROJECT_DIR$/04_java_string/04_java_string.iml" />
+      <module fileurl="file://$PROJECT_DIR$/05_java_file/05_java_file.iml" filepath="$PROJECT_DIR$/05_java_file/05_java_file.iml" />
+      <module fileurl="file://$PROJECT_DIR$/06_java_OOP_basic/06_java_OOP_basic.iml" filepath="$PROJECT_DIR$/06_java_OOP_basic/06_java_OOP_basic.iml" />
+      <module fileurl="file://$PROJECT_DIR$/07_java_object_array/07_java_object_array.iml" filepath="$PROJECT_DIR$/07_java_object_array/07_java_object_array.iml" />
+      <module fileurl="file://$PROJECT_DIR$/08_java_OOP_techniques/08_java_OOP_techniques.iml" filepath="$PROJECT_DIR$/08_java_OOP_techniques/08_java_OOP_techniques.iml" />
+      <module fileurl="file://$PROJECT_DIR$/09_java_OOP_advanced/09_java_OOP_advanced.iml" filepath="$PROJECT_DIR$/09_java_OOP_advanced/09_java_OOP_advanced.iml" />
+      <module fileurl="file://$PROJECT_DIR$/99_java_algorithm/99_java_algorithm.iml" filepath="$PROJECT_DIR$/99_java_algorithm/99_java_algorithm.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Calculator/Calculator.iml" filepath="$PROJECT_DIR$/Calculator/Calculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java.iml" filepath="$PROJECT_DIR$/.idea/Java.iml" />
+    </modules>
+  </component>
+</project>
